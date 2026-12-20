@@ -1,0 +1,3 @@
+PyGrassReal Passive Media Pack (.p3z)
+Zero-script web media archive for py3s:// transport.
+Contains verified raster images and UTF-8 text without PDF, SVG, HTML, or JavaScript.
