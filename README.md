@@ -21,16 +21,9 @@
 
 ---
 
-## Ecosystem Role
+## Overview
 
-| Standard | MIME / Scheme | Purpose |
-| :--- | :--- | :--- |
-| **`.p3z`** | `application/vnd.pygrassreal.p3z+zip` *(IANA Pending)* | **Zero-script passive media pack** organizing `images/`, `video/`, `audio/`, and `text/` with SHA-256 manifest verification. |
-| **`.p3gz`** | `application/vnd.pygrassreal.p3gz+zip` *(IANA Pending)* | **Self-contained offline page bundle** packing `index.p3g`, `.py3s`/`.py4s`, and assets into one file. |
-| **`.p3g`** | `text/vnd.pygrassreal.p3g` *(IANA Pending)* | **Declarative plain-text script** (UTF-8) controlling images, video, audio, HUD controls, scroll timelines, and safe vector overlays. |
-| **`.py3s`** | `model/vnd.pygrassreal.py3s` *(IANA Registered)* | **Binary 3D asset container** combining compressed `.spz` 3DGS, 1:1 physics collision mesh, metadata, thumbnail, and optional 3D print package. |
-| **`.py4s`** | `model/vnd.pygrassreal.py4s` *(IANA Registered)* | **Binary 4D dynamic asset container** with temporal motion fields and deformable physics collision. |
-| **`py3s://`** | Provisional URI Scheme (RFC 7595, IANA Pending) | **OS deep-link scheme** launching native spatial browsers directly without an HTML browser. |
+`.p3z` (`application/vnd.pygrassreal.p3z+zip`) is a zero-script passive web media archive built on PKZIP 2.0. It organizes raster images, video, audio, and UTF-8 plain text into four strict directories with per-file SHA-256 verification in `manifest.json`, and explicitly forbids scripts, `.pdf`, `.svg`, HTML/JS/CSS, `.p3g`, and 3D containers.
 
 ---
 
