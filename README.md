@@ -9,9 +9,7 @@
 
 [![Specification](https://img.shields.io/badge/Specification-v1.0-blue.svg)](SPECIFICATION.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![MIME Type](https://img.shields.io/badge/MIME%20(Pending)-application%2Fvnd.pygrassreal.p3z%2Bzip-yellow.svg)](SPECIFICATION.md)
 [![NVIDIA Inception](https://img.shields.io/badge/NVIDIA%20Inception-Program%20Member-76B900?logo=nvidia&logoColor=white)](https://www.nvidia.com/en-us/startups/)
-[![NASA Space Apps 2026](https://img.shields.io/badge/NASA%20Space%20Apps-2026%20Global%20Participant-0B3D91?logo=nasa&logoColor=white)](https://www.spaceappschallenge.org/)
 
 **A clean, organized PKZIP 2.0 media pack for `py3s://` and web delivery — strictly limited to passive raster images, video, audio, and UTF-8 text. Explicitly forbids `.pdf`, `.svg`, HTML, CSS, JavaScript, XML, `.p3g`, and 3D containers.**
 
