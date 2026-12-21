@@ -18,7 +18,7 @@ To preserve a minimal attack surface with **zero active scripting**, `.p3z` stri
 | Standard | Media Type / Scheme | Role |
 | :--- | :--- | :--- |
 | **`.p3z`** | `application/vnd.pygrassreal.p3z+zip` *(IANA Pending)* | **Zero-script passive media pack** organizing `images/`, `video/`, `audio/`, and `text/` with SHA-256 manifest verification (no PDF, SVG, HTML, JS, `.p3g`, or 3D). |
-| **`.p3gz`** | `application/vnd.pygrassreal.p3g+zip` *(IANA Pending)* | **Self-contained offline page bundle** containing `index.p3g`, `.py3s`/`.py4s`, and assets. |
+| **`.p3gz`** | `application/vnd.pygrassreal.p3gz+zip` *(IANA Pending)* | **Self-contained offline page bundle** containing `index.p3g`, `.py3s`/`.py4s`, and assets. |
 | **`.p3g`** | `text/vnd.pygrassreal.p3g` *(IANA Pending)* | **Declarative plain-text script** (UTF-8) controlling images, video, audio, HUD widgets, scroll timelines, and safe vector overlays. |
 | **`.py3s`** | `model/vnd.pygrassreal.py3s` *(IANA Registered)* | **Binary 3D asset container** combining compressed `.spz` 3DGS, 1:1 physics collision mesh, metadata, thumbnail, and optional 3D print package. |
 | **`.py4s`** | `model/vnd.pygrassreal.py4s` *(IANA Registered)* | **Binary 4D dynamic asset container** with temporal motion fields and deformable physics collision. |
